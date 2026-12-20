@@ -22,7 +22,7 @@ $${\color{red}\ *⋆\color{gray}\ 18\ 𝔂𝓮𝓪𝓻𝓼\ 𝓸𝓵𝓭\color{r
 $${\color{red}\ BAD}$$ 
 </p>
 <p align="center">
-$${\color{red}\ °❀⋆\color{gray}\ 𝓗𝓪𝓿𝓮\ 𝓼𝓸𝓬𝓲𝓪𝓵\ 𝓪𝓷𝔁𝓲𝓮𝓽𝔂\color{red}\ ࿔\color{gray}\ 𝓗𝓪𝓼\ 𝓲𝓷𝓼𝓸𝓶𝓷𝓲𝓪\color{red}\ .ೃ*:･}$$ 
+$${\color{red}\ °❀⋆\color{gray}\ 𝓗𝓪𝓿𝓮\ 𝓼𝓸𝓬𝓲𝓪𝓵\ 𝓪𝓷𝔁𝓲𝓮𝓽𝔂\color{red}\ ࿔\ .ೃ*:･}$$ 
 </p>
 
 <p align="center">
