@@ -50,7 +50,7 @@ $${\color{red}\ ->\color{gray}\ 𝓓𝓒\ 𝓒𝓸𝓶𝓲𝓬𝓼}$$
 $${\color{red}\ ->\color{gray}\ 𝓣𝔀𝓲𝓼𝓽𝓮𝓭\ 𝓦𝓸𝓷𝓭𝓮𝓻𝓵𝓪𝓷𝓭}$$ 
   </p>
   <p align="center">
-$${\color{red}\ ->\color{gray}\ 𝓑𝓪𝓭\ 𝓣𝓱𝓲𝓷𝓰𝓼}$$ 
+$${\color{red}\ ->\color{gray}\ 𝓣𝓻𝓲𝓰𝓾𝓷}$$ 
 </p>
 <p align="center">
 $${\color{red}\ ->\color{gray}\ 𝓑𝓵𝓸𝓬𝓴𝓽𝓪𝓵𝓮𝓼}$$ 
