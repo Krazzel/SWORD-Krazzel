@@ -19,21 +19,6 @@ $${\color{red}\ *⋆\color{gray}\ 8𝓽𝓮𝓮𝓷\color{red}\ ༺\color{gray}\
 </p>
 
 <p align="center">
-$${\color{red}\ BAD}$$ 
-</p>
-<p align="center">
-$${\color{red}\ °❀⋆\color{gray}\ 𝓗𝓪𝓿𝓮\ 𝓼𝓸𝓬𝓲𝓪𝓵\ 𝓪𝓷𝔁𝓲𝓮𝓽𝔂\color{red}\ ࿔\ .ೃ*:･}$$ 
-</p>
-
-<p align="center">
-$${\color{red}\ LOVES}$$ 
-</p>
-
-<p align="center">
-$${\color{red}\ *⋆\color{gray}\ 𝓜𝓾𝓼𝓲𝓬\color{red}\ ༺\color{gray}\ 𝓓𝓻𝓪𝔀𝓲𝓷𝓰\color{red}\ 𓆩⚔𓆪\color{gray}\ 𝓖𝓪𝓶𝓲𝓷𝓰\color{red}\ ༻⋆}$$ 
-</p>
-
-<p align="center">
 $${\color{red}\ MULTIFANDOM}$$ 
 </p>
 
